@@ -12,6 +12,9 @@
 | 📈 **[Time-Series Signal Analysis](https://github.com/NataliaZhydeikina/time-series-signal-analysis)** | Python, NumPy, Pandas, Matplotlib | Моделювання трендів і шуму, аналіз аномальних вимірювань та валютних курсів. |
 | 🌫️ **[Air Quality Sensor Regression](https://github.com/NataliaZhydeikina/air-quality-sensor-regression)** | Python, Jupyter, Pandas, Scikit-learn | Регресійний аналіз сенсорних вимірювань і концентрацій забруднювачів. |
 | 🛍️ **[Customer Personality Segmentation](https://github.com/NataliaZhydeikina/customer-personality-segmentation)** | Python, Pandas, NumPy, Scikit-learn | Дослідження поведінки споживачів і кластеризація клієнтів. |
+| 📉 **[Alpha-Beta-Gamma Filter](https://github.com/NataliaZhydeikina/alpha-beta-gamma-filter)** | Python, NumPy, Pandas, Matplotlib | Згладжування шумних часових рядів і валютних спостережень. |
+| 📊 **[Regional Profit Forecast](https://github.com/NataliaZhydeikina/regional-profit-forecast)** | Python, Pandas, NumPy, Matplotlib | Аналіз прибутку за регіонами та прогноз на шість місяців. |
+| 🛒 **[Retail Sales and Profit Analysis](https://github.com/NataliaZhydeikina/retail-sales-profit-analysis)** | Python, Pandas, NumPy, Matplotlib | Аналіз продажів, прибутку, знижок і сезонності. |
 
 ---
 
@@ -25,6 +28,9 @@
 | 🚢 **[Titanic Survival Prediction](https://github.com/NataliaZhydeikina/titanic-survival-prediction)** | Python, Pandas, TensorFlow/Keras, Scikit-learn | Прогноз виживання пасажирів Титаніка з ознакоінженерією та налаштуванням моделі. |
 | 🧠 **[Perceptron and Character Recognition](https://github.com/NataliaZhydeikina/perceptron-and-character-recognition)** | Python, NumPy, Matplotlib | Перцептрон для бінарної класифікації та нейромережа для розпізнавання символів. |
 | 💳 **[Multi-Criteria Credit Scoring](https://github.com/NataliaZhydeikina/multi-criteria-credit-scoring)** | Python, Pandas, NumPy, Matplotlib | Демонстраційна багатокритеріальна оцінка кредитного ризику на синтетичних даних. |
+| 🚚 **[Food Delivery Transport Scoring](https://github.com/NataliaZhydeikina/food-delivery-transport-scoring)** | Python, Pandas, NumPy, Matplotlib | Ранжування типів транспорту для доставки методом Вороніна. |
+| 🗺️ **[Lviv Landmark Assistant](https://github.com/NataliaZhydeikina/lviv-landmark-assistant)** | Python, Pandas, NLTK | Україномовний помічник для пошуку інформації про пам’ятки Львова. |
+| 🌃 **[Night City Light Analysis](https://github.com/NataliaZhydeikina/night-city-light-analysis)** | Python, OpenCV, NumPy, Scikit-learn | Виявлення нічних вогнів, порівняння зображень і аналіз відео. |
 
 ---
 
